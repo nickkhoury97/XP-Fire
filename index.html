@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XP Fire Protection | Fire Safety, Testing &amp; Compliance — Sydney</title>
+  <meta name="description" content="XP Fire Protection delivers end-to-end fire safety services across Sydney — AS1851 testing &amp; maintenance, Annual Fire Safety Statements, fire order management, passive fire and fire engineering. Compliance without the headache.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ======================= Top bar ======================= -->
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar__item topbar__hide-sm">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.1-7-11a7 7 0 0 1 14 0c0 5.9-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        Servicing Greater Sydney &amp; surrounds
+      </div>
+      <div style="display:flex; gap:1.6rem; flex-wrap:wrap;">
+        <span class="topbar__item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+          24/7 Emergency: <a href="tel:1300000000">1300 000 000</a>
+        </span>
+        <span class="topbar__item topbar__hide-sm">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          <a href="mailto:service@xpfire.com.au">service@xpfire.com.au</a>
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================= Header ======================= -->
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html" aria-label="XP Fire Protection — home">
+        <svg class="brand__mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <path d="M24 3 6 9v14c0 11 7.6 19 18 22 10.4-3 18-11 18-22V9L24 3z" fill="#0c1220"/>
+          <path d="M24 3 6 9v14c0 11 7.6 19 18 22 10.4-3 18-11 18-22V9L24 3z" stroke="url(#brandGrad)" stroke-width="2.4" fill="none"/>
+          <path d="M24 13c1.2 3.6 5.4 5.7 5.4 10.4 0 3.4-2.4 6.1-5.4 6.1s-5.4-2.7-5.4-6.1c0-2 .8-3.4 1.8-4.8.3 1.2 1 2 2 2.4-.5-2.8-.1-5.9 1.6-8z" fill="url(#brandGrad)"/>
+          <defs>
+            <linearGradient id="brandGrad" x1="6" y1="3" x2="42" y2="45">
+              <stop stop-color="#ff7a3d"/><stop offset="1" stop-color="#c92a2a"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <span class="brand__name">XP <span>Fire</span><span class="brand__tag">Fire Protection</span></span>
+      </a>
+
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html" class="is-active">Home</a>
+        <a href="services.html">Services</a>
+        <a href="resources.html">Resources</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-cta">
+        <a class="btn btn--flame" href="contact.html">
+          Get a Free Quote
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ======================= Animated Hero ======================= -->
+    <section class="hero">
+      <div class="hero__blueprint" aria-hidden="true"></div>
+      <div class="hero__glow" aria-hidden="true"></div>
+      <canvas id="emberCanvas" aria-hidden="true"></canvas>
+
+      <div class="container">
+        <div class="hero__inner">
+          <div>
+            <span class="hero__badge"><span class="pulse-dot"></span> Sydney's fire compliance specialists</span>
+            <h1>Fire protection that never <span class="grad-text">misses a beat.</span></h1>
+            <p class="hero__lede">
+              From routine AS1851 testing to Annual Fire Safety Statements and full fire order
+              management — XP Fire Protection keeps your building compliant, your people safe
+              and your inbox quiet. One team. Zero headaches.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--flame" href="contact.html">
+                Book an Inspection
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+              <a class="btn btn--ghost" href="services.html">Explore Our Services</a>
+            </div>
+            <div class="hero__stats">
+              <div class="hero__stat">
+                <div class="num"><span data-count="30" data-suffix="+">0</span></div>
+                <div class="lbl">Years' combined expertise</div>
+              </div>
+              <div class="hero__stat">
+                <div class="num"><span data-count="750" data-suffix="+">0</span></div>
+                <div class="lbl">Units in a single building</div>
+              </div>
+              <div class="hero__stat">
+                <div class="num"><span data-count="100" data-suffix="%">0</span></div>
+                <div class="lbl">AFSS lodged on time</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Animated shield: draws itself in, flame flickers, detection rings pulse -->
+          <div class="hero__art" aria-hidden="true">
+            <svg class="shield-scene" viewBox="0 0 400 420" fill="none">
+              <!-- pulsing detection rings -->
+              <circle class="sonar-ring" cx="200" cy="210" r="150" stroke="#ff7a3d" stroke-width="1.2" opacity="0.4"/>
+              <circle class="sonar-ring sonar-ring--2" cx="200" cy="210" r="150" stroke="#ffb347" stroke-width="1" opacity="0.35"/>
+              <circle class="sonar-ring sonar-ring--3" cx="200" cy="210" r="150" stroke="#e8491d" stroke-width="1" opacity="0.3"/>
+
+              <!-- orbiting sensor nodes -->
+              <g class="orbit-node">
+                <circle cx="200" cy="52" r="5" fill="#ffb347"/>
+                <circle cx="200" cy="52" r="10" stroke="#ffb347" stroke-width="1" opacity="0.4"/>
+                <circle cx="342" cy="290" r="4" fill="#ff7a3d"/>
+                <circle cx="58" cy="290" r="4" fill="#e8491d"/>
+              </g>
+
+              <!-- shield outline draws itself -->
+              <path class="shield-draw" d="M200 60 L90 96 V220 C90 300 138 352 200 372 C262 352 310 300 310 220 V96 Z"
+                    stroke="url(#heroGrad)" stroke-width="4" stroke-linejoin="round"/>
+
+              <!-- inner shield fill fades in -->
+              <path class="shield-fill" d="M200 78 L106 109 V219 C106 289 148 336 200 354 C252 336 294 289 294 219 V109 Z"
+                    fill="rgba(255,122,61,0.06)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+              <!-- flickering flame -->
+              <g class="flame-core">
+                <path d="M200 140 C208 168 236 182 236 218 C236 244 220 262 200 262 C180 262 164 244 164 218 C164 202 170 191 178 180 C180 189 185 195 192 198 C188 177 190 156 200 140 Z"
+                      fill="url(#heroGrad)"/>
+                <path d="M200 196 C204 210 216 216 216 232 C216 245 209 253 200 253 C191 253 184 245 184 232 C184 224 187 218 191 213 C192 217 194 220 197 222 C195 212 196 204 200 196 Z"
+                      fill="#0c1220" opacity="0.9"/>
+                <path d="M200 208 C203 217 210 221 210 231 C210 239 206 244 200 244 C194 244 190 239 190 231 C190 226 192 222 194 219 C195 221 196 223 198 224 C197 218 198 213 200 208 Z"
+                      fill="#ffb347"/>
+              </g>
+
+              <!-- tick of assurance under the flame -->
+              <path class="shield-draw" d="M170 300 l20 20 40 -42" stroke="#ffb347" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+              <defs>
+                <linearGradient id="heroGrad" x1="90" y1="60" x2="310" y2="372">
+                  <stop stop-color="#ff7a3d"/><stop offset="0.55" stop-color="#e8491d"/><stop offset="1" stop-color="#c92a2a"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__scroll" aria-hidden="true">Scroll</div>
+    </section>
+
+    <!-- ======================= Trust bar ======================= -->
+    <div class="trustbar">
+      <div class="container">
+        <div class="trustbar__item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3z"/><path d="m9 12 2 2 4-4"/></svg>
+          AS1851-2012 Compliant Servicing
+        </div>
+        <div class="trustbar__item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="5"/><path d="M9 13 7 22l5-3 5 3-2-9"/></svg>
+          Accredited Fire Safety Assessors
+        </div>
+        <div class="trustbar__item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 10h18"/></svg>
+          Deadline-Driven AFSS Management
+        </div>
+        <div class="trustbar__item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+          24/7 Emergency Callouts
+        </div>
+      </div>
+    </div>
+
+    <!-- ======================= Services overview ======================= -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">What we do</span>
+          <h2>Every fire service your building needs. One accountable team.</h2>
+          <p>We manage all specialist disciplines in-house or under one contract — so you're never chasing three contractors for one Annual Fire Safety Statement.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card reveal">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 4h6v6"/><path d="M20 4 9 15"/><path d="M9 8H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1v-4"/></svg>
+            </div>
+            <h3>Testing &amp; Maintenance</h3>
+            <p>Routine inspection and testing of all essential fire safety measures to AS1851-2012 — extinguishers, hydrants, hose reels, sprinklers, detection, doors, dampers and lighting.</p>
+            <a class="card__link" href="services.html#testing">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+
+          <article class="card reveal reveal-d1">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg>
+            </div>
+            <h3>Annual Fire Safety Statements</h3>
+            <p>End-to-end AFSS management by accredited Fire Safety Assessors. We inspect, rectify, certify and lodge with council and Fire &amp; Rescue NSW — before the deadline, every time.</p>
+            <a class="card__link" href="services.html#afss">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+
+          <article class="card reveal reveal-d2">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/><path d="M10 9h1M13 9h1M10 12h1M13 12h1"/></svg>
+            </div>
+            <h3>Fire Order Management</h3>
+            <p>Received a fire order or notice of intention? We liaise with council, scope the works, complete every upgrade and close the order out — start to finish, one point of contact.</p>
+            <a class="card__link" href="services.html#fire-orders">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+            </div>
+            <h3>Passive Fire Protection</h3>
+            <p>Fire doors, dampers, penetration sealing and fire-stopping — the silent systems that contain fire and smoke. Inspected, repaired and certified to keep compartmentation intact.</p>
+            <a class="card__link" href="services.html#passive">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+
+          <article class="card reveal reveal-d1">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg>
+            </div>
+            <h3>Fire Engineering &amp; Design</h3>
+            <p>Certified hydrant and sprinkler design drawings, hydraulic calculations, exit and emergency lighting layouts and performance solutions — engineered in-house, built to comply.</p>
+            <a class="card__link" href="services.html#engineering">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+
+          <article class="card reveal reveal-d2">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 8v.01"/><path d="M8.5 14a4 4 0 0 0 7 0"/><path d="M12 3v2M21 12h-2M5 12H3"/></svg>
+            </div>
+            <h3>Smoke Alarm Compliance</h3>
+            <p>Smoke alarm testing, replacement and certification for landlords, real estate agents and strata — fully compliant with NSW residential tenancy and strata legislation.</p>
+            <a class="card__link" href="services.html#smoke-alarms">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= Why us ======================= -->
+    <section class="section" style="background:#fff;">
+      <div class="container">
+        <div class="split">
+          <figure class="img-ph img-ph--portrait reveal" aria-label="Image placeholder">
+            <div class="img-ph__inner">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg>
+              <figcaption>Image placeholder — technician testing a fire panel or hydrant on site</figcaption>
+            </div>
+          </figure>
+
+          <div class="reveal reveal-d1">
+            <span class="eyebrow">Why XP Fire</span>
+            <h2 style="font-size:clamp(1.7rem,3.2vw,2.4rem); margin:0.8rem 0 1rem;">We take the headache out of fire compliance.</h2>
+            <p style="color:var(--muted);">
+              Most building managers don't lose sleep over fire safety — they lose sleep over
+              paperwork, chasing contractors and deadlines that arrive without warning. That's the
+              part we've engineered out. XP Fire Protection pairs licensed technicians with a
+              compliance team that tracks every date, every defect and every document for you.
+            </p>
+            <ul class="checklist">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 13 4 4L19 7"/></svg><span><strong>Proactive deadline tracking</strong> — we chase the AFSS, not the other way around. You'll never be surprised by a due date or a penalty notice.</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 13 4 4L19 7"/></svg><span><strong>One accountable contractor</strong> — mechanical, passive, electrical and engineering under a single contract and a single monthly report.</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 13 4 4L19 7"/></svg><span><strong>Strata specialists</strong> — proven across residential and commercial strata from boutique blocks to buildings of 750+ units.</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 13 4 4L19 7"/></svg><span><strong>Transparent reporting</strong> — plain-English condition reports with photos, quotes and timelines. You always know what's next and why.</span></li>
+            </ul>
+            <div style="margin-top:2rem;">
+              <a class="btn btn--dark" href="contact.html">Talk to Our Team
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= AFSS process ======================= -->
+    <section class="section section--dark">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">The XP method</span>
+          <h2>Your Annual Fire Safety Statement, handled in four steps.</h2>
+          <p>No chasing. No jargon. No last-minute panic. Here's exactly what happens when you hand your building's compliance to XP Fire Protection.</p>
+        </div>
+
+        <div class="process">
+          <div class="process__step reveal">
+            <h3>Inspect &amp; Assess</h3>
+            <p>We audit every essential fire safety measure on your building's fire safety schedule and benchmark it against AS1851-2012 and the relevant standards.</p>
+          </div>
+          <div class="process__step reveal reveal-d1">
+            <h3>Report &amp; Quote</h3>
+            <p>You receive a clear condition report — what passed, what failed, what it costs to fix and how urgent each item really is. No inflated scopes, ever.</p>
+          </div>
+          <div class="process__step reveal reveal-d2">
+            <h3>Rectify &amp; Certify</h3>
+            <p>Our technicians complete the rectifications, and our accredited Fire Safety Assessors verify and certify each measure is performing to standard.</p>
+          </div>
+          <div class="process__step reveal reveal-d3">
+            <h3>Lodge &amp; Remind</h3>
+            <p>We prepare and lodge your AFSS with council and Fire &amp; Rescue NSW, then track next year's deadline so the cycle starts early — not late.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= Sectors ======================= -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Who we work with</span>
+          <h2>Trusted across every class of building.</h2>
+          <p>From class 2 apartment towers to industrial estates, we tailor testing regimes, reporting and budgets to how your property actually runs.</p>
+        </div>
+
+        <div class="grid-4">
+          <div class="sector reveal">
+            <figure class="img-ph" aria-label="Image placeholder">
+              <div class="img-ph__inner">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg>
+                <figcaption>Image placeholder — residential apartment building</figcaption>
+              </div>
+            </figure>
+            <div class="sector__label">Strata &amp; Residential<small>Class 2 buildings, 2–750+ units</small></div>
+          </div>
+          <div class="sector reveal reveal-d1">
+            <figure class="img-ph" aria-label="Image placeholder">
+              <div class="img-ph__inner">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg>
+                <figcaption>Image placeholder — commercial office tower</figcaption>
+              </div>
+            </figure>
+            <div class="sector__label">Commercial<small>Offices, retail &amp; mixed-use</small></div>
+          </div>
+          <div class="sector reveal reveal-d2">
+            <figure class="img-ph" aria-label="Image placeholder">
+              <div class="img-ph__inner">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg>
+                <figcaption>Image placeholder — warehouse / industrial facility</figcaption>
+              </div>
+            </figure>
+            <div class="sector__label">Industrial<small>Warehouses &amp; logistics</small></div>
+          </div>
+          <div class="sector reveal reveal-d3">
+            <figure class="img-ph" aria-label="Image placeholder">
+              <div class="img-ph__inner">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg>
+                <figcaption>Image placeholder — real estate agent handing over keys</figcaption>
+              </div>
+            </figure>
+            <div class="sector__label">Real Estate &amp; Landlords<small>Smoke alarm compliance</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= Testimonials ======================= -->
+    <section class="section" style="background:#fff;">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="eyebrow">Client feedback</span>
+          <h2>Managers who stopped worrying about fire compliance.</h2>
+        </div>
+
+        <div class="grid-3">
+          <article class="quote-card reveal">
+            <div class="quote-card__stars" aria-label="5 stars">★★★★★</div>
+            <p>"XP Fire took over a building that was two months from an overdue AFSS with a list of defects nobody had actioned. They scoped it, fixed it and lodged on time. I moved our whole portfolio across."</p>
+            <footer>Strata Manager<small>Residential portfolio, Inner West</small></footer>
+          </article>
+          <article class="quote-card reveal reveal-d1">
+            <div class="quote-card__stars" aria-label="5 stars">★★★★★</div>
+            <p>"The reporting is what sets them apart. Photos, plain English, honest pricing. When the committee asks a question, I already have the answer in front of me."</p>
+            <footer>Building Manager<small>Mixed-use tower, Sydney CBD</small></footer>
+          </article>
+          <article class="quote-card reveal reveal-d2">
+            <div class="quote-card__stars" aria-label="5 stars">★★★★★</div>
+            <p>"We had a fire order hanging over a warehouse for over a year. XP handled council, the engineering and the works — order closed out without me attending a single meeting."</p>
+            <footer>Facility Owner<small>Industrial estate, Western Sydney</small></footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= CTA band ======================= -->
+    <section class="cta-band">
+      <div class="container">
+        <div class="reveal">
+          <h2>Is your building compliant right now?</h2>
+          <p>If you're not sure, that's the answer. Book a no-obligation fire safety review and we'll tell you exactly where you stand — in plain English.</p>
+        </div>
+        <div class="reveal reveal-d1" style="display:flex; gap:1rem; flex-wrap:wrap;">
+          <a class="btn btn--flame" href="contact.html">Book a Free Review
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="tel:1300000000">Call 1300 000 000</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================= Footer ======================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__main">
+        <div>
+          <a class="brand footer-brand" href="index.html">
+            <svg class="brand__mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <path d="M24 3 6 9v14c0 11 7.6 19 18 22 10.4-3 18-11 18-22V9L24 3z" stroke="url(#brandGradF)" stroke-width="2.4" fill="none"/>
+              <path d="M24 13c1.2 3.6 5.4 5.7 5.4 10.4 0 3.4-2.4 6.1-5.4 6.1s-5.4-2.7-5.4-6.1c0-2 .8-3.4 1.8-4.8.3 1.2 1 2 2 2.4-.5-2.8-.1-5.9 1.6-8z" fill="url(#brandGradF)"/>
+              <defs>
+                <linearGradient id="brandGradF" x1="6" y1="3" x2="42" y2="45">
+                  <stop stop-color="#ff7a3d"/><stop offset="1" stop-color="#c92a2a"/>
+                </linearGradient>
+              </defs>
+            </svg>
+            <span class="brand__name" style="color:#fff;">XP <span>Fire</span><span class="brand__tag">Fire Protection</span></span>
+          </a>
+          <p>Sydney's end-to-end fire protection partner. Testing, maintenance, certification and fire engineering for strata, commercial and industrial buildings.</p>
+          <div class="footer-badges">
+            <span>AS1851-2012</span>
+            <span>Accredited FSA</span>
+            <span>Fully Licensed &amp; Insured</span>
+          </div>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html#testing">Testing &amp; Maintenance</a></li>
+            <li><a href="services.html#afss">Annual Fire Safety Statements</a></li>
+            <li><a href="services.html#fire-orders">Fire Order Management</a></li>
+            <li><a href="services.html#passive">Passive Fire Protection</a></li>
+            <li><a href="services.html#engineering">Fire Engineering &amp; Design</a></li>
+            <li><a href="services.html#smoke-alarms">Smoke Alarm Compliance</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="contact.html">Get a Quote</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:1300000000">1300 000 000 (24/7)</a></li>
+            <li><a href="mailto:service@xpfire.com.au">service@xpfire.com.au</a></li>
+            <li>Servicing Greater Sydney,<br>NSW, Australia</li>
+            <li>Mon–Fri 7:00am–5:00pm<br>Emergency callouts anytime</li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__legal">
+        <span>© <span data-year>2026</span> XP Fire Protection Pty Ltd. All rights reserved.</span>
+        <span>ABN 00 000 000 000 &nbsp;|&nbsp; Fire protection services across Sydney, NSW</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
