@@ -1,0 +1,14 @@
+{
+  "name": "xp-fire-protection-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static website for XP Fire Protection. No build step — package.json exists only to provide dev-server shortcuts.",
+  "scripts": {
+    "start": "node serve.js",
+    "dev": "node serve.js",
+    "start:local": "node serve.js --local"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

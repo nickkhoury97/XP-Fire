@@ -15,6 +15,43 @@ A four-page static website for a Sydney-based fire protection company, inspired 
 No build step required — open `index.html` in a browser, or host the folder on any
 static host (Netlify, Vercel, GitHub Pages, cPanel, etc.).
 
+## Running it locally (and from other devices)
+
+Opening `index.html` straight off the filesystem works, but `file://` URLs make
+relative links and the canvas animation behave inconsistently. For anything more
+than a quick look, run the bundled dev server — zero dependencies, Node 18+:
+
+```bash
+npm start          # or: node serve.js
+```
+
+It binds to `0.0.0.0`, so **remote connections are enabled by default** and it
+prints every address it's reachable on:
+
+```
+  local    http://localhost:3000
+  network  http://192.168.1.42:3000
+```
+
+Open a `network` URL on your phone or tablet (same Wi-Fi) to check the hero
+animation and responsive layouts on real hardware — a virtual device in devtools
+won't tell you how the ember canvas actually performs on a mid-range phone.
+
+| Command | Reachable from |
+|---|---|
+| `npm start` | this machine **and** other devices on the network |
+| `npm run start:local` | this machine only (`127.0.0.1`) |
+| `PORT=8080 npm start` | as above, on port 8080 |
+| `HOST=192.168.1.42 npm start` | one specific interface |
+
+**If a device can't connect**, the server is almost never the problem — check
+that both devices are on the same network (guest Wi-Fi is usually isolated),
+then your OS firewall, which will often prompt the first time Node listens.
+
+> This server is for local development on a trusted network: plain HTTP,
+> read-only, no authentication. Don't port-forward it or expose it to the public
+> internet — use one of the static hosts above for that.
+
 ## The animated home banner
 
 The hero combines four layers, all fire-protection themed:
@@ -58,5 +95,7 @@ hero is scrolled off-screen.
 ├── resources.html
 ├── contact.html
 ├── css/styles.css   # design system + all page styles
-└── js/main.js       # nav, scroll reveals, counters, FAQ, hero ember animation
+├── js/main.js       # nav, scroll reveals, counters, FAQ, hero ember animation
+├── serve.js         # zero-dependency dev server (network-accessible)
+└── package.json     # dev-server scripts only — no dependencies, no build
 ```
